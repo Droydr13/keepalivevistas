@@ -535,5 +535,372 @@
     "peso": "300",
     "agregado": "2026-11-27T18:41:13.973Z",
     "ultimaRevision": "2026-11-27T18:41:13.973Z"
+  },
+  {
+    "imdbId": "tt0086320",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://vids.st/storage/cdn/video150779/master.m3u8",
+    "referer": "https://vids.st/e/150779",
+    "embedUrl": "https://vids.st/e/150779",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [],
+    "plataforma": null,
+    "titulo": "Campamento Sangriento",
+    "peso": null,
+    "agregado": "2026-11-29T15:39:34.225Z",
+    "ultimaRevision": "2026-11-29T15:39:34.225Z"
+  },
+  {
+    "imdbId": "tt0097498",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://vids.st/storage/uploads/video151740/1001542307.mkv",
+    "referer": "https://vids.st/e/151740",
+    "embedUrl": "https://vids.st/e/151740",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [],
+    "plataforma": null,
+    "titulo": "Puertas al Infierno",
+    "peso": null,
+    "agregado": "2026-11-29T15:39:35.763Z",
+    "ultimaRevision": "2026-11-29T15:39:35.763Z"
+  },
+  {
+    "imdbId": "tt1155076",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://vids.st/storage/cdn/video176761/master.m3u8",
+    "referer": "https://vids.st/e/176761",
+    "embedUrl": "https://vids.st/e/176761",
+    "idioma": "Dual",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL"
+    ],
+    "plataforma": null,
+    "titulo": "Karate Kid",
+    "peso": "1.09 GB",
+    "agregado": "2026-11-29T15:39:36.862Z",
+    "ultimaRevision": "2026-11-29T15:39:36.862Z"
+  },
+  {
+    "imdbId": "tt0090327",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video186997/Juego-Diab-lico-1986-.mkv",
+    "referer": "https://vids.st/e/186997",
+    "embedUrl": "https://vids.st/e/186997",
+    "idioma": "Dual",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264"
+    ],
+    "plataforma": null,
+    "titulo": "Witchboard: Juego diabólico",
+    "peso": "3.45 GB",
+    "agregado": "2026-11-29T15:39:37.628Z",
+    "ultimaRevision": "2026-11-29T15:39:37.628Z"
+  },
+  {
+    "imdbId": "tt0071627",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video187003/La-Casa-de-los-Siete-Muertos-1974-.mkv",
+    "referer": "https://vids.st/e/187003",
+    "embedUrl": "https://vids.st/e/187003",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264"
+    ],
+    "plataforma": null,
+    "titulo": "La Casa de los Siete Muertos",
+    "peso": "3.22 GB",
+    "agregado": "2026-11-29T15:39:38.043Z",
+    "ultimaRevision": "2026-11-29T15:39:38.043Z"
+  },
+  {
+    "imdbId": "tt0071790",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video187006/Madhouse.1974.1080p.BluRay.Dual.Latino.mkv",
+    "referer": "https://vids.st/e/187006",
+    "embedUrl": "https://vids.st/e/187006",
+    "idioma": "Dual",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264"
+    ],
+    "plataforma": null,
+    "titulo": "La mansión sangrienta",
+    "peso": "1.97 GB",
+    "agregado": "2026-11-29T15:39:38.465Z",
+    "ultimaRevision": "2026-11-29T15:39:38.465Z"
+  },
+  {
+    "imdbId": "tt2708254",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video200755/94982.mkv",
+    "referer": "https://vids.st/e/200755",
+    "embedUrl": "https://vids.st/e/200755",
+    "idioma": "Multi",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "EAC3",
+      "ATMOS"
+    ],
+    "plataforma": "Netflix",
+    "titulo": "La vida de un rey",
+    "peso": "3.6 GB",
+    "agregado": "2026-11-29T15:39:38.836Z",
+    "ultimaRevision": "2026-11-29T15:39:38.836Z"
+  },
+  {
+    "imdbId": "tt16358384",
+    "tipo": "series",
+    "temporada": 4,
+    "episodio": 6,
+    "url": "https://cdn.vids.st/video200893/tulsa-king-4x06-lat.mkv",
+    "referer": "https://vids.st/e/200893",
+    "embedUrl": "https://vids.st/e/200893",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "HDTV",
+      "AAC"
+    ],
+    "plataforma": "Paramount+",
+    "titulo": "Tulsa King",
+    "peso": "600M",
+    "agregado": "2026-11-29T15:39:39.201Z",
+    "ultimaRevision": "2026-11-29T15:39:39.201Z"
+  },
+  {
+    "imdbId": "tt43650419",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 8,
+    "url": "https://cdn.vids.st/video201101/95443.mp4",
+    "referer": "https://vids.st/e/201101",
+    "embedUrl": "https://vids.st/e/201101",
+    "idioma": "Subtitulado",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "AV1",
+      "HDTV",
+      "AAC"
+    ],
+    "plataforma": null,
+    "titulo": "貸した魔力は【リボ払い】で強制徴収",
+    "peso": "170M",
+    "agregado": "2026-11-29T15:39:39.581Z",
+    "ultimaRevision": "2026-11-29T15:39:39.581Z"
+  },
+  {
+    "imdbId": "tt21454134",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video201174/The-Bikeriders.mp4",
+    "referer": "https://vids.st/e/201174",
+    "embedUrl": "https://vids.st/e/201174",
+    "idioma": "Multi",
+    "idiomaDetalle": [
+      "Latino",
+      "Castellano",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "EAC3",
+      "ATMOS"
+    ],
+    "plataforma": null,
+    "titulo": "El club de los vándalos",
+    "peso": "4.5GB",
+    "agregado": "2026-11-29T15:39:40.032Z",
+    "ultimaRevision": "2026-11-29T15:39:40.032Z"
+  },
+  {
+    "imdbId": "tt2131532",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video202785/Hide-2015-.mp4",
+    "referer": "https://vids.st/e/202785",
+    "embedUrl": "https://vids.st/e/202785",
+    "idioma": "Dual",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": null,
+    "tags": [
+      "H264",
+      "AC3 5.1",
+      "ATMOS",
+      "60 FPS"
+    ],
+    "plataforma": null,
+    "titulo": "Hidden: Terror en Kingsville",
+    "peso": "6GB",
+    "agregado": "2026-11-29T15:39:40.397Z",
+    "ultimaRevision": "2026-11-29T15:39:40.397Z"
+  },
+  {
+    "imdbId": "tt0443536",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video202835/master.mp4",
+    "referer": "https://vids.st/e/202835",
+    "embedUrl": "https://vids.st/e/202835",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "720p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AAC"
+    ],
+    "plataforma": null,
+    "titulo": "¡Buza Caperuza! La verdadera historia",
+    "peso": "400M",
+    "agregado": "2026-11-29T15:39:40.772Z",
+    "ultimaRevision": "2026-11-29T15:39:40.772Z"
+  },
+  {
+    "imdbId": "tt26743760",
+    "tipo": "series",
+    "temporada": 3,
+    "episodio": 9,
+    "url": "https://cdn.vids.st/video202963/97042.mkv",
+    "referer": "https://vids.st/e/202963",
+    "embedUrl": "https://vids.st/e/202963",
+    "idioma": "Multi",
+    "idiomaDetalle": [
+      "Latino",
+      "Castellano",
+      "Inglés",
+      "Japonés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "EAC3"
+    ],
+    "plataforma": "TOKYO MX",
+    "titulo": "Los diarios de la boticaria",
+    "peso": "900M",
+    "agregado": "2026-11-29T15:39:41.159Z",
+    "ultimaRevision": "2026-11-29T15:39:41.159Z"
+  },
+  {
+    "imdbId": "tt16358384",
+    "tipo": "series",
+    "temporada": 4,
+    "episodio": 7,
+    "url": "https://cdn.vids.st/video202977/97031.mkv",
+    "referer": "https://vids.st/e/202977",
+    "embedUrl": "https://vids.st/e/202977",
+    "idioma": "Multi",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "EAC3"
+    ],
+    "plataforma": "Paramount+",
+    "titulo": "Tulsa King",
+    "peso": "1.6GB",
+    "agregado": "2026-11-29T15:39:41.523Z",
+    "ultimaRevision": "2026-11-29T15:39:41.523Z"
+  },
+  {
+    "imdbId": "tt0093170",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video202983/Los-hombres-detr-s-del-Sol-1988-DVDRip.mp4",
+    "referer": "https://vids.st/e/202983",
+    "embedUrl": "https://vids.st/e/202983",
+    "idioma": "Castellano",
+    "idiomaDetalle": [],
+    "calidad": "720p",
+    "tags": [],
+    "plataforma": null,
+    "titulo": "黑太陽731",
+    "peso": "300",
+    "agregado": "2026-11-29T15:39:41.910Z",
+    "ultimaRevision": "2026-11-29T15:39:41.910Z"
+  },
+  {
+    "imdbId": "tt0163025",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video203317/Jurassic-park-3-Amzn-latino.mp4",
+    "referer": "https://vids.st/e/203317",
+    "embedUrl": "https://vids.st/e/203317",
+    "idioma": "Multi",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AC3 5.1",
+      "ATMOS"
+    ],
+    "plataforma": "Amazon",
+    "titulo": "Parque Jurásico III",
+    "peso": "4.60GB",
+    "agregado": "2026-11-29T15:39:47.224Z",
+    "ultimaRevision": "2026-11-29T15:39:47.224Z"
   }
 ]
