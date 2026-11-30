@@ -902,5 +902,27 @@
     "peso": "4.60GB",
     "agregado": "2026-11-29T15:39:47.224Z",
     "ultimaRevision": "2026-11-29T15:39:47.224Z"
+  },
+  {
+    "imdbId": "tt43691383",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 9,
+    "url": "https://cdn.vids.st/video203662/97990.mkv",
+    "referer": "https://vids.st/e/203662",
+    "embedUrl": "https://vids.st/e/203662",
+    "idioma": "Subtitulado",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AC3 2.0"
+    ],
+    "plataforma": "Crunchyroll",
+    "titulo": "So What's Wrong with Getting Reborn as a Goblin?",
+    "peso": "900M",
+    "agregado": "2026-11-30T20:08:43.874Z",
+    "ultimaRevision": "2026-11-30T20:08:43.874Z"
   }
 ]
