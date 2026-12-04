@@ -670,5 +670,30 @@
     "peso": "900M",
     "agregado": "2026-11-30T20:08:43.874Z",
     "ultimaRevision": "2026-11-30T20:08:43.874Z"
+  },
+  {
+    "imdbId": "tt16358384",
+    "tipo": "series",
+    "temporada": 4,
+    "episodio": 8,
+    "url": "https://cdn.vids.st/video210438/98816.mkv",
+    "referer": "https://vids.st/e/210438",
+    "embedUrl": "https://vids.st/e/210438",
+    "idioma": "Multi",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AAC"
+    ],
+    "plataforma": "Paramount+",
+    "titulo": "Tulsa King",
+    "peso": "1.30GB",
+    "agregado": "2026-12-04T16:44:25.719Z",
+    "ultimaRevision": "2026-12-04T16:44:25.720Z"
   }
 ]
