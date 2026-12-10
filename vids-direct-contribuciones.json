@@ -11579,5 +11579,68 @@
     "peso": "Entre 513MB Y 233MB",
     "agregado": "2026-12-09T06:20:18.855Z",
     "ultimaRevision": "2026-12-09T06:20:18.855Z"
+  },
+  {
+    "imdbId": "tt0489597",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 2,
+    "url": "https://cdn.vids.st/video202898/Japan-Service-Hyd02.mkv",
+    "referer": "https://vids.st/e/202898",
+    "embedUrl": "https://vids.st/e/202898",
+    "idioma": "Japonés",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "SDR"
+    ],
+    "plataforma": null,
+    "titulo": "花より男子",
+    "peso": "Entre 513MB Y 233MB",
+    "agregado": "2026-12-10T02:33:18.102Z",
+    "ultimaRevision": "2026-12-10T02:33:18.102Z"
+  },
+  {
+    "imdbId": "tt0489597",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 3,
+    "url": "https://cdn.vids.st/video202897/Japan-Service-Hyd03.mkv",
+    "referer": "https://vids.st/e/202897",
+    "embedUrl": "https://vids.st/e/202897",
+    "idioma": "Japonés",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "SDR"
+    ],
+    "plataforma": null,
+    "titulo": "花より男子",
+    "peso": "Entre 513MB Y 233MB",
+    "agregado": "2026-12-10T02:33:18.502Z",
+    "ultimaRevision": "2026-12-10T02:33:18.502Z"
+  },
+  {
+    "imdbId": "tt0489597",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 1,
+    "url": "https://cdn.vids.st/video202895/Japan-Service-Hyd01.mkv",
+    "referer": "https://vids.st/e/202895",
+    "embedUrl": "https://vids.st/e/202895",
+    "idioma": "Japonés",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "SDR"
+    ],
+    "plataforma": null,
+    "titulo": "花より男子",
+    "peso": "Entre 513MB Y 233MB",
+    "agregado": "2026-12-10T02:33:18.993Z",
+    "ultimaRevision": "2026-12-10T02:33:18.993Z"
   }
 ]
