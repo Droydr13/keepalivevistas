@@ -35990,5 +35990,31 @@
     "peso": null,
     "agregado": "2026-12-11T01:08:46.264Z",
     "ultimaRevision": "2026-12-11T01:08:46.264Z"
+  },
+  {
+    "imdbId": "tt16358384",
+    "tipo": "series",
+    "temporada": 4,
+    "episodio": 9,
+    "url": "https://cdn.vids.st/video214724/100472.mkv",
+    "referer": "https://vids.st/e/214724",
+    "embedUrl": "https://vids.st/e/214724",
+    "idioma": "Dual",
+    "idiomaDetalle": [
+      "Latino",
+      "Inglés"
+    ],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AC3 2.0",
+      "AC3 5.1"
+    ],
+    "plataforma": "Paramount+",
+    "titulo": "Tulsa King",
+    "peso": null,
+    "agregado": "2026-12-11T16:46:17.022Z",
+    "ultimaRevision": "2026-12-11T16:46:17.023Z"
   }
 ]
