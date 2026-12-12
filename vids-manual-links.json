@@ -36057,5 +36057,115 @@
     "peso": null,
     "agregado": "2026-12-11T17:42:07.407Z",
     "ultimaRevision": "2026-12-11T17:42:07.407Z"
+  },
+  {
+    "imdbId": "tt10056824",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 81,
+    "url": "https://cdn.vids.st/video214427/Jezabel-temp-01-81.webm",
+    "referer": "https://vids.st/e/214427",
+    "embedUrl": "https://vids.st/e/214427",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AAC"
+    ],
+    "plataforma": "Vix",
+    "titulo": "Jezabel",
+    "peso": null,
+    "agregado": "2026-12-12T19:26:40.794Z",
+    "ultimaRevision": "2026-12-12T19:26:40.794Z"
+  },
+  {
+    "imdbId": "tt10056824",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 82,
+    "url": "https://cdn.vids.st/video214428/Jezabel-temp-01-82.webm",
+    "referer": "https://vids.st/e/214428",
+    "embedUrl": "https://vids.st/e/214428",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AAC"
+    ],
+    "plataforma": "Vix",
+    "titulo": "Jezabel",
+    "peso": null,
+    "agregado": "2026-12-12T19:26:42.194Z",
+    "ultimaRevision": "2026-12-12T19:26:42.194Z"
+  },
+  {
+    "imdbId": "tt10056824",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 83,
+    "url": "https://cdn.vids.st/video214429/Jezabel-temp-01-83.webm",
+    "referer": "https://vids.st/e/214429",
+    "embedUrl": "https://vids.st/e/214429",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AAC"
+    ],
+    "plataforma": "Vix",
+    "titulo": "Jezabel",
+    "peso": null,
+    "agregado": "2026-12-12T19:26:43.594Z",
+    "ultimaRevision": "2026-12-12T19:26:43.594Z"
+  },
+  {
+    "imdbId": "tt10056824",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 84,
+    "url": "https://cdn.vids.st/video214430/Jezabel-temp-01-84.webm",
+    "referer": "https://vids.st/e/214430",
+    "embedUrl": "https://vids.st/e/214430",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "AAC"
+    ],
+    "plataforma": "Vix",
+    "titulo": "Jezabel",
+    "peso": null,
+    "agregado": "2026-12-12T19:26:44.704Z",
+    "ultimaRevision": "2026-12-12T19:26:44.704Z"
+  },
+  {
+    "imdbId": "tt43650419",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 11,
+    "url": "https://cdn.vids.st/video215192/100673.mkv",
+    "referer": "https://vids.st/e/215192",
+    "embedUrl": "https://vids.st/e/215192",
+    "idioma": "Subtitulado",
+    "idiomaDetalle": [],
+    "calidad": "1080p",
+    "tags": [
+      "H264",
+      "WEB-DL",
+      "EAC3"
+    ],
+    "plataforma": "Crunchyroll",
+    "titulo": "貸した魔力は【リボ払い】で強制徴収",
+    "peso": null,
+    "agregado": "2026-12-12T19:26:45.371Z",
+    "ultimaRevision": "2026-12-12T19:26:45.371Z"
   }
 ]
