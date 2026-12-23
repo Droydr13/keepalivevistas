@@ -11997,5 +11997,45 @@
     "peso": "94 MB",
     "agregado": "2026-12-23T15:23:12.669Z",
     "ultimaRevision": "2026-12-23T15:23:12.669Z"
+  },
+  {
+    "imdbId": "tt6922826",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 2,
+    "url": "https://cdn.vids.st/video222502/1000199762.mp4",
+    "referer": "https://vids.st/e/222502",
+    "embedUrl": "https://vids.st/e/222502",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "480p",
+    "tags": [
+      "WEB-DL"
+    ],
+    "plataforma": "Disney",
+    "titulo": "O11CE",
+    "peso": "90 MB",
+    "agregado": "2026-12-23T15:23:19.321Z",
+    "ultimaRevision": "2026-12-23T15:23:19.321Z"
+  },
+  {
+    "imdbId": "tt6922826",
+    "tipo": "series",
+    "temporada": 1,
+    "episodio": 1,
+    "url": "https://cdn.vids.st/video222499/1000199761.mp4",
+    "referer": "https://vids.st/e/222499",
+    "embedUrl": "https://vids.st/e/222499",
+    "idioma": "Latino",
+    "idiomaDetalle": [],
+    "calidad": "480p",
+    "tags": [
+      "WEB-DL"
+    ],
+    "plataforma": "Disney",
+    "titulo": "O11CE",
+    "peso": "94 MB",
+    "agregado": "2026-12-23T15:23:19.684Z",
+    "ultimaRevision": "2026-12-23T15:23:19.684Z"
   }
 ]
