@@ -12055,5 +12055,23 @@
     "peso": null,
     "agregado": "2026-12-23T16:06:05.704Z",
     "ultimaRevision": "2026-12-23T16:06:05.704Z"
+  },
+  {
+    "imdbId": "tt21357150",
+    "tipo": "movie",
+    "temporada": null,
+    "episodio": null,
+    "url": "https://cdn.vids.st/video220002/Avengers-Doomsday.mp4",
+    "referer": "https://vids.st/e/220002",
+    "embedUrl": "https://vids.st/e/220002",
+    "idioma": "Subtitulado",
+    "idiomaDetalle": [],
+    "calidad": null,
+    "tags": [],
+    "plataforma": null,
+    "titulo": "Avengers: Doomsday",
+    "peso": "2.75 GB",
+    "agregado": "2026-12-23T16:18:33.238Z",
+    "ultimaRevision": "2026-12-23T16:18:33.238Z"
   }
 ]
